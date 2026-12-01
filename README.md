@@ -1,13 +1,13 @@
-# Ranking Companion
+# BnS Companion
 
 Windows companion for Blade & Soul Live: separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.3.1 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.3.1)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.2 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.2)
 
 ## Install or upgrade
 
-1. Close all Live clients and exit Ranking Companion through its tray menu.
-2. Run the installer. Keep **Finish game setup and open Ranking Companion** checked.
+1. Close all Live clients and exit BnS Companion through its tray menu.
+2. Run the installer. Keep **Finish game setup and open BnS Companion** checked.
 3. Setup finds a single supported Live installation automatically. Multiple or custom installations may require selecting the game folder once.
 4. Enter the world on one character per account. Characters and accounts are discovered automatically, and rankings are collected with F11 closed.
 
@@ -25,7 +25,7 @@ Storage, mail, unclaimed shop items and existing HMC balances are not included. 
 
 Gold, silver and copper appear beside each character in Cards and Compact list, with a separate saved total for each account. Enter each character once to record their balance; inactive characters retain their last observation.
 
-Use **Manage accounts** to create, rename and reorder custom groups and assign accounts. Each account's data stays separate.
+Use **Manage accounts** to create, rename and reorder custom groups and assign accounts. Each account's data stays separate. Verified accounts show NA / EU labels. The same account used in both regions is tracked separately, and matching character names do not mix their rankings or inventories. Existing account names and groups are preserved when their region is verified.
 
 ## Dungeon Journal
 
@@ -50,4 +50,4 @@ Release information is signed, and the installer size and SHA-256 are checked be
 
 This repository contains public installers, update information and documentation only. Source code remains private. No account keys, saved rankings or Google credentials are distributed. Update checks do not upload your characters or account data.
 
-Ranking Companion is an independent project, not an official Blade & Soul application.
+BnS Companion is an independent project, not an official Blade & Soul application.
