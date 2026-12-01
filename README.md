@@ -2,7 +2,7 @@
 
 Windows companion for Blade & Soul Live: separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.2 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.2)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.3 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.3)
 
 ## Install or upgrade
 
