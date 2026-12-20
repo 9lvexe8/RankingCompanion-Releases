@@ -2,16 +2,24 @@
 
 Windows companion for Blade & Soul Live: separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.12 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.12)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.16 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.16)
 
 ## Install or upgrade
 
-1. Exit BnS Companion through its tray menu. Updating from public 1.5.11 or earlier to 1.5.12 also requires all Live clients to close for the new solo-dungeon collector. Matching R3-R6 test installations can keep Live open.
-2. Run the installer and keep the offered setup/reopen option checked.
-3. Setup finds a single supported Live installation automatically. Multiple or custom installations may require selecting the game folder once.
-4. Enter the world on one character per account. Characters and accounts are discovered automatically, and rankings are collected with F11 closed.
+**Close all Live clients before upgrading from 1.5.15 or earlier to 1.5.16.** This update replaces the ranking collector.
+
+- **Built-in updater** · Choose **Check for updates** in the tray menu or **Setup & data**, then select **Update**. Companion reopens after installation.
+- **Manual install** · Exit Companion from the tray if it is running. Run **Ranking-Companion-Setup-1.5.16.exe** and keep the setup and reopen option checked.
+
+Setup finds a single supported Live installation automatically. If you have multiple or custom installations, select the game folder when prompted. Enter the world on one character per account. Companion discovers characters and accounts automatically and collects rankings with F11 closed.
 
 No manual character lists or Google connection are required. Existing accounts, rankings, rewards, history and preferences stay on your PC. Google Sheets is optional.
+
+## Rankings and storage in 1.5.16
+
+The current character gets priority. Each client shows its own progress. For example, **7/7 ready · Account 7/40** means all seven known rankings for that character have refreshed while the account scan continues. Hover over a client for details. Missing pages leave previously saved ranks intact.
+
+Companion cleans up old installer files in the background and preserves pre-update exports and logs. The Dungeon journal keeps the latest 10 automatic backups made from 1.5.16 onward. Earlier backups and manual exports stay in place.
 
 ## Venture Tokens
 
