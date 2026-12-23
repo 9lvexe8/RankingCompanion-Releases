@@ -2,20 +2,22 @@
 
 Windows companion for Blade & Soul Live: separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.16 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.16)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.17 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.17)
 
 ## Install or upgrade
 
-**Close all Live clients before upgrading from 1.5.15 or earlier to 1.5.16.** This update replaces the ranking collector.
+**Close all Live clients to finish installing 1.5.17.** This release updates all four game components for NA/EU Live 5.49.10703.30.
+
+- **Automatic component updates** · In **Setup & data**, enable **Automatically update game components when Live is closed** and leave Companion running. If you see “Waiting for support”, choose **Check game compatibility** or wait up to 15 minutes for the next check.
 
 - **Built-in updater** · Choose **Check for updates** in the tray menu or **Setup & data**, then select **Update**. Companion reopens after installation.
-- **Manual install** · Exit Companion from the tray if it is running. Run **Ranking-Companion-Setup-1.5.16.exe** and keep the setup and reopen option checked.
+- **Manual install** · Exit Companion from the tray if it is running. Run **Ranking-Companion-Setup-1.5.17.exe** and keep the setup and reopen option checked.
 
 Setup finds a single supported Live installation automatically. If you have multiple or custom installations, select the game folder when prompted. Enter the world on one character per account. Companion discovers characters and accounts automatically and collects rankings with F11 closed.
 
 No manual character lists or Google connection are required. Existing accounts, rankings, rewards, history and preferences stay on your PC. Google Sheets is optional.
 
-## Rankings and storage in 1.5.16
+## Rankings and storage
 
 The current character gets priority. Each client shows its own progress. For example, **7/7 ready · Account 7/40** means all seven known rankings for that character have refreshed while the account scan continues. Hover over a client for details. Missing pages leave previously saved ranks intact.
 
@@ -36,6 +38,8 @@ Gold, silver and copper appear beside each character in Cards and Compact list, 
 Use **Manage accounts** to create, rename and reorder custom groups and assign accounts. Each account's data stays separate. Verified accounts show NA / EU labels. The same account used in both regions is tracked separately, and matching character names do not mix their rankings or inventories. Existing account names and groups are preserved when their region is verified.
 
 ## Dungeon Journal
+
+**Live patch 10703** · The collector read zone and quota data, and saved runs passed replay tests. A new clear and loot pickup still need confirmation on this patch.
 
 Namdo Shrine, Hall of Trials and Substratum keep separate Stage 5 and Stage 6 records; Brood Chamber and supported solo dungeons also have automatic clear tracking.
 
@@ -59,7 +63,7 @@ Release information is signed, and the installer size and SHA-256 are checked be
 
 ## Compatibility
 
-- Current supported game: **Live 5.49.10702.18**. NEO is not supported.
+- Companion 1.5.17 supports **NA/EU Live 5.49.10703.30**. NEO is not supported.
 - Full scans can take several minutes depending on roster size, server replies and area changes.
 - Weekly qualification requires confirmed current-week evidence and remains **Unknown** otherwise. A season rank alone does not prove participation.
 - Capture coverage varies by dungeon, difficulty and loot source. Unverified or incomplete loot evidence remains Unknown instead of being treated as zero.
