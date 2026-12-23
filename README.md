@@ -1,21 +1,27 @@
 # BnS Companion
 
-Windows companion for Blade & Soul Live: separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
+Windows companion for Blade & Soul Live with separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.17 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.17)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.18 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.18)
 
 ## Install or upgrade
 
-**Close all Live clients to finish installing 1.5.17.** This release updates all four game components for NA/EU Live 5.49.10703.30.
+**Close all Live clients to finish installing 1.5.18.** This release updates all four game components and supports both verified variants of NA/EU Live 5.49.10703.30.
 
 - **Automatic component updates** · In **Setup & data**, enable **Automatically update game components when Live is closed** and leave Companion running. If you see “Waiting for support”, choose **Check game compatibility** or wait up to 15 minutes for the next check.
 
 - **Built-in updater** · Choose **Check for updates** in the tray menu or **Setup & data**, then select **Update**. Companion reopens after installation.
-- **Manual install** · Exit Companion from the tray if it is running. Run **Ranking-Companion-Setup-1.5.17.exe** and keep the setup and reopen option checked.
+- **Manual install** · Exit Companion from the tray if it is running. Run **Ranking-Companion-Setup-1.5.18.exe** and keep the setup and reopen option checked.
 
 Setup finds a single supported Live installation automatically. If you have multiple or custom installations, select the game folder when prompted. Enter the world on one character per account. Companion discovers characters and accounts automatically and collects rankings with F11 closed.
 
 No manual character lists or Google connection are required. Existing accounts, rankings, rewards, history and preferences stay on your PC. Google Sheets is optional.
+
+## Overview and accounts
+
+**Overview** shows the NA/EU patch highlights, events, Battle Pass, dungeon and gear changes. Check the season dates and weekly rewards for each of the seven ranking boards. Calendar estimates are marked separately. Korean updates stay in **Regions**.
+
+Expand **Accounts** and select an account by its full name to see its characters, rankings and balances. The separate Characters shortcut has been removed.
 
 ## Rankings and storage
 
@@ -63,7 +69,7 @@ Release information is signed, and the installer size and SHA-256 are checked be
 
 ## Compatibility
 
-- Companion 1.5.17 supports **NA/EU Live 5.49.10703.30**. NEO is not supported.
+- Companion 1.5.18 supports **NA/EU Live 5.49.10703.30**. NEO is not supported.
 - Full scans can take several minutes depending on roster size, server replies and area changes.
 - Weekly qualification requires confirmed current-week evidence and remains **Unknown** otherwise. A season rank alone does not prove participation.
 - Capture coverage varies by dungeon, difficulty and loot source. Unverified or incomplete loot evidence remains Unknown instead of being treated as zero.
