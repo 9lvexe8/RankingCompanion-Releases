@@ -2,19 +2,23 @@
 
 Windows companion for Blade & Soul Live with separate account rosters, background class rankings, expected Hongmoon Coin, history, weekly/season rewards, tokens, gold and a Dungeon Journal.
 
-**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.19 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.19)
+**[Download the latest installer](https://github.com/9lvexe8/RankingCompanion-Releases/releases/latest)** · [1.5.20 patch notes](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v1.5.20)
 
 ## Install or upgrade
 
-**Updating from 1.5.18?** You can leave Live open with matching game components. Choose **Update** when Companion prompts you. For a first install or if setup asks, close all Live clients.
+**Updating from 1.5.19?** You can leave Live open with matching game components. Choose **Update** when Companion prompts you. For a first install or if setup asks, close all Live clients.
 
 - **Built-in updater** · Choose **Check for updates** in the tray menu or **Setup & data**, then select **Update**. Companion reopens after installation.
-- **Manual install** · Exit Companion from the tray and run **Ranking-Companion-Setup-1.5.19.exe** in your existing installation folder.
+- **Manual install** · Exit Companion from the tray and run **Ranking-Companion-Setup-1.5.20.exe** in your existing installation folder.
 - **Game compatibility** · If you see “Waiting for support”, choose **Check game compatibility** or allow up to 15 minutes for the next check with automatic component updates enabled.
 
 Setup finds a single supported Live installation automatically. If you have multiple or custom installations, select the game folder when prompted. Enter the world on one character per account. Companion discovers characters and accounts automatically and collects rankings with F11 closed.
 
 No manual character lists or Google connection are required. Existing accounts, rankings, rewards, history and preferences stay on your PC. Google Sheets is optional.
+
+## Christmas in the Realm
+
+Merry Christmas and Happy New Year! Through January 22, 2027, Christmas animations keep playing when you switch apps. Minimize Companion or send it to the tray to pause them. Open **Setup & data → Atmosphere** to turn the Christmas theme, frosted glass or motion on or off separately. Companion respects Windows animation settings. The Christmas theme ends automatically on January 23, local time.
 
 ## Overview and accounts
 
@@ -72,7 +76,7 @@ Release information is signed, and the installer size and SHA-256 are checked be
 
 ## Compatibility
 
-- Companion 1.5.19 supports **NA/EU Live 5.49.10703.30**. NEO is not supported.
+- Companion 1.5.20 supports **NA/EU Live 5.49.10703.30**. NEO is not supported.
 - Full scans can take several minutes depending on roster size, server replies and area changes.
 - Weekly qualification requires confirmed current-week evidence and remains **Unknown** otherwise. A season rank alone does not prove participation.
 - Capture coverage varies by dungeon, difficulty and loot source. Unverified or incomplete loot evidence remains Unknown instead of being treated as zero.
