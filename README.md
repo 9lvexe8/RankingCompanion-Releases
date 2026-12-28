@@ -2,11 +2,20 @@
 
 BnS Companion for Windows tracks Blade & Soul Live accounts, rankings, expected Hongmoon Coin, tokens, gold, weekly rewards and dungeon loot. Your library stays on your PC.
 
-**[Download Companion 2.0.0](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.0/Ranking-Companion-Setup-2.0.0.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.0)
+**[Download Companion 2.0.1](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.1/Ranking-Companion-Setup-2.0.1.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.1)
+
+## Updating from 1.5.20 or 2.0.0
+
+Both versions can update directly to 2.0.1. If you want to check now, use the steps for your version.
+
+- **1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then **Update to 2.0.1**.
+- **2.0.0** — Open **Setup & data → App updates**, choose **Check for updates**, then **Update & restart**.
+
+If setup previously stopped with code 7, choose **Check for updates** again. Version 2.0.1 supports Insights histories up to 256 MiB, retries temporary file locks and checks interrupted upgrades before continuing. Keep your saved files and backups.
+
+If you shortened an Insights journal to finish a previous update, save the original backup somewhere permanent. In 2.0.1, go to **Setup & data → Backups & recovery → Backup & import → Reward history → Review backup**. Select the original **Insights/journal.json** and review the counts. **Add missing history** keeps newer records and preferences. You can skip this step if you never shortened your history.
 
 ## Moving from 1.5.20
-
-Choose **Update** when the prompt appears. To check immediately, use **Check for updates** from the 1.5.20 tray menu or **Setup & data**. If you chose **Later** or turned off automatic checks, you can still check manually.
 
 Companion backs up your rankings and copies supported local accounts, characters, balances, token inventories, portraits, rankings and dungeon history into the Rust version. It keeps your original 1.x library and startup preference. No manual export, separate importer or Rust installation is needed.
 
@@ -16,7 +25,7 @@ Google Sheets syncing has been retired. Existing online documents are unchanged.
 
 ## First install
 
-1. Close Live and run **Ranking-Companion-Setup-2.0.0.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
+1. Close Live and run **Ranking-Companion-Setup-2.0.1.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
 2. Open Companion and enter the world on one character per account. Let the ranking scan finish. Larger rosters, server delays and area changes can extend a scan.
 3. Visit each character once to record normal inventory and gold. Automatic reading keeps the active character current. Inactive characters keep their last saved values.
 
@@ -34,7 +43,7 @@ Namdo Shrine, Hall of Trials and Substratum track Stage 5 and Stage 6 separately
 
 ## Updates and compatibility
 
-Companion 2.0.0 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
+Companion 2.0.1 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
 
 The updater verifies the publisher signature on the listing, the installer size and its SHA-256 before starting setup. The installer itself is unsigned in Windows. Use the official release link above. Update checks do not upload your accounts, characters or rankings.
 
