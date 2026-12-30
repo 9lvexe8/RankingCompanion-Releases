@@ -2,18 +2,22 @@
 
 BnS Companion for Windows tracks Blade & Soul Live accounts, rankings, expected Hongmoon Coin, tokens, gold, weekly rewards and dungeon loot. Your library stays on your PC.
 
-**[Download Companion 2.0.1](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.1/Ranking-Companion-Setup-2.0.1.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.1)
+**[Download Companion 2.0.2](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.2/Ranking-Companion-Setup-2.0.2.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.2)
 
-## Updating from 1.5.20 or 2.0.0
+## Updating to 2.0.2
 
-Both versions can update directly to 2.0.1. If you want to check now, use the steps for your version.
+If setup stopped with **“Insights history could not be verified”** or **code 7**, close the stopped setup and check for updates again under your usual Windows account. Keep your library and backups in place. You can skip 2.0.1.
 
-- **1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then **Update to 2.0.1**.
-- **2.0.0** — Open **Setup & data → App updates**, choose **Check for updates**, then **Update & restart**.
+- **2.0.0 or 2.0.1** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
+- **1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then **Update to 2.0.2**.
 
-If setup previously stopped with code 7, choose **Check for updates** again. Version 2.0.1 supports Insights histories up to 256 MiB, retries temporary file locks and checks interrupted upgrades before continuing. Keep your saved files and backups.
+### How Insights recovery works
 
-If you shortened an Insights journal to finish a previous update, save the original backup somewhere permanent. In 2.0.1, go to **Setup & data → Backups & recovery → Backup & import → Reward history → Review backup**. Select the original **Insights/journal.json** and review the counts. **Add missing history** keeps newer records and preferences. You can skip this step if you never shortened your history.
+Setup keeps a verified 2.0 library in use. When importing older data, it checks the original Insights journal first. If an interrupted save left extra blank bytes at the end, setup can recover a fully verified journal. Otherwise it looks for a verified backup for the same accounts. Check the recovery notice for the last verified date. A backup may lack more recent records.
+
+If no matching history can be verified, setup keeps the original, saves a separate local copy and imports the rest of your verified library. New scans can save normally. Unverified older records stay out of Insights. Setup still stops if it cannot preserve the original or verify required library data. Keep the complete journal if it exceeds the 256 MiB limit.
+
+To restore missing records, choose **Review** in the notice or open **Setup & data → Backups & recovery → Backup & import → Reward history → Review backup**. Select a good original **Insights/journal.json**, review the counts and choose **Add missing history**. This also works if you shortened a journal during an earlier update. Newer records and settings stay in place.
 
 ## Moving from 1.5.20
 
@@ -25,7 +29,7 @@ Google Sheets syncing has been retired. Existing online documents are unchanged.
 
 ## First install
 
-1. Close Live and run **Ranking-Companion-Setup-2.0.1.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
+1. Close Live and run **Ranking-Companion-Setup-2.0.2.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
 2. Open Companion and enter the world on one character per account. Let the ranking scan finish. Larger rosters, server delays and area changes can extend a scan.
 3. Visit each character once to record normal inventory and gold. Automatic reading keeps the active character current. Inactive characters keep their last saved values.
 
@@ -43,7 +47,7 @@ Namdo Shrine, Hall of Trials and Substratum track Stage 5 and Stage 6 separately
 
 ## Updates and compatibility
 
-Companion 2.0.1 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
+Companion 2.0.2 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
 
 The updater verifies the publisher signature on the listing, the installer size and its SHA-256 before starting setup. The installer itself is unsigned in Windows. Use the official release link above. Update checks do not upload your accounts, characters or rankings.
 
