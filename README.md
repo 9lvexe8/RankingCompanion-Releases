@@ -19,12 +19,13 @@ Companion saves your order automatically and shows it on the **Accounts** page. 
 ## Updating to 2.0.4
 
 - **2.0.0 through 2.0.3** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
-- **1.2.0 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.4**. Close all Live clients first if you are on **1.5.17 or earlier**.
+- **1.5.1 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.4**. Close all Live clients first if you are on **1.5.17 or earlier**.
+- **1.2.0 through 1.5.0** — These versions can download 2.0.4, but setup stops before replacing the single-file program. Skip 2.0.4 and use **2.0.5 or later** when available. Keep your current installation and saved data in place.
 - **No update option** — Exit Companion from the tray, close Live and run the installer linked above in the existing installation folder.
 
 If you saw **code 3** on exFAT, close the older setup and check again for **2.0.4**. Keep your installation and saved data in place. No drive reformat is needed.
 
-If an earlier setup stopped with **“Insights history could not be verified”** or **code 7**, close that setup and check for updates again under your usual Windows account. Keep your library and backups in place. You can update directly to 2.0.4.
+If an earlier setup stopped with **“Insights history could not be verified”** or **code 7**, close that setup and check for updates again under your usual Windows account. Keep your library and backups in place. Versions 1.5.1 through 2.0.3 can update directly to 2.0.4.
 
 ### How Insights recovery works
 
