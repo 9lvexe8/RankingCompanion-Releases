@@ -2,11 +2,15 @@
 
 BnS Companion for Windows tracks Blade & Soul Live accounts, rankings, expected Hongmoon Coin, tokens, gold, weekly rewards and dungeon loot. Your library stays on your PC.
 
-**[Download Companion 2.0.4](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.4/Ranking-Companion-Setup-2.0.4.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.4)
+**[Download Companion 2.0.5](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.5/Ranking-Companion-Setup-2.0.5.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.5)
 
-## What changed in 2.0.4
+## What changed in 2.0.5
 
-Setup now handles exFAT drives that previously stopped with **code 3**. It retries temporary file locks and explains what to check if setup cannot continue. Restarting with administrator access is more reliable.
+Companion releases from **1.0.0 through 1.5.0** used a single program file. Setup now recognizes these versions without looking for a separate library file. You can upgrade directly to **2.0.5** and keep your original data.
+
+If an earlier setup stopped, close that installer and check for updates again. Choose **2.0.5**. You can skip intermediate versions.
+
+This release also handles exFAT drives that previously stopped with **code 3**. It retries temporary file locks and explains what to check if setup cannot continue. Restarting with administrator access is more reliable.
 
 **Rankings** and **Overview** show season and weekly deadlines on the same regional clock. For example, the NA season ends at **00:00 ET on 27 January 2027** in both views. The actual deadline is unchanged.
 
@@ -16,16 +20,15 @@ Drag an account in the left sidebar to the highlighted line. Hold over **Show mo
 
 Companion saves your order automatically and shows it on the **Accounts** page. The **Up** and **Down** buttons are still available. When a search or folder shows only some accounts, moving one leaves the hidden accounts in their existing positions.
 
-## Updating to 2.0.4
+## Updating to 2.0.5
 
-- **2.0.0 through 2.0.3** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
-- **1.5.1 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.4**. Close all Live clients first if you are on **1.5.17 or earlier**.
-- **1.2.0 through 1.5.0** — These versions can download 2.0.4, but setup stops before replacing the single-file program. Skip 2.0.4 and use **2.0.5 or later** when available. Keep your current installation and saved data in place.
-- **No update option** — Exit Companion from the tray, close Live and run the installer linked above in the existing installation folder.
+- **2.0.0 through 2.0.4** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
+- **1.2.0 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.5**. Close all Live clients first if you are on **1.5.17 or earlier**.
+- **1.0.0 and 1.1 previews 12–15** — Exit Companion from the tray, close Live and run the installer linked above in the existing installation folder.
 
-If you saw **code 3** on exFAT, close the older setup and check again for **2.0.4**. Keep your installation and saved data in place. No drive reformat is needed.
+If you saw **code 3** on exFAT, keep your installation and saved data in place. You can leave the drive format as it is.
 
-If an earlier setup stopped with **“Insights history could not be verified”** or **code 7**, close that setup and check for updates again under your usual Windows account. Keep your library and backups in place. Versions 1.5.1 through 2.0.3 can update directly to 2.0.4.
+If you saw **“Insights history could not be verified”** or **code 7**, retry under your usual Windows account. Keep your library and backups in place.
 
 ### How Insights recovery works
 
@@ -45,7 +48,7 @@ Google Sheets syncing has been retired. Existing online documents are unchanged.
 
 ## First install
 
-1. Close Live and run **Ranking-Companion-Setup-2.0.4.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
+1. Close Live and run **Ranking-Companion-Setup-2.0.5.exe**. Choose the Live game folder if prompted. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
 2. Open Companion and enter the world on one character per account. Let the ranking scan finish. Larger rosters, server delays and area changes can extend a scan.
 3. Visit each character once to record normal inventory and gold. Automatic reading keeps the active character current. Inactive characters keep their last saved values.
 
@@ -63,7 +66,7 @@ Namdo Shrine, Hall of Trials and Substratum track Stage 5 and Stage 6 separately
 
 ## Updates and compatibility
 
-Companion 2.0.4 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
+Companion 2.0.5 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Component installation waits for Live to close.
 
 The updater verifies the publisher signature on the listing, the installer size and its SHA-256 before starting setup. The installer itself is unsigned in Windows. Use the official release link above. Update checks do not upload your accounts, characters or rankings.
 
