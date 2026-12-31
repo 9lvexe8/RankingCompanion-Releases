@@ -2,11 +2,27 @@
 
 BnS Companion for Windows tracks Blade & Soul Live accounts, rankings, expected Hongmoon Coin, tokens, gold, weekly rewards and dungeon loot. Your library stays on your PC.
 
-**[Download Companion 2.0.6](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.6/Ranking-Companion-Setup-2.0.6.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.6)
+**[Download Companion 2.0.7](https://github.com/9lvexe8/RankingCompanion-Releases/releases/download/v2.0.7/Ranking-Companion-Setup-2.0.7.exe)** · [Release notes and checksum](https://github.com/9lvexe8/RankingCompanion-Releases/releases/tag/v2.0.7)
 
-## What changed in 2.0.6
+## What changed in 2.0.7
 
-If **Game compatibility** shows **0 of 4 collectors match** after an upgrade, Companion 2.0.6 can now update recognized older collectors in the connected Live 10703 folder. You do not need a separate repair download.
+**Install 2.0.7 once using Update & restart.** Earlier versions still need your approval for this update. If your version has no updater, exit Companion and run the installer in your existing folder.
+
+### Future app updates
+
+With automatic updates enabled, Companion can install verified releases from the tray, including after Windows sign-in if you already use that option. All Blade & Soul Live clients must be closed.
+
+With the dashboard open, Companion waits for a minute of inactivity and shows a 30-second countdown. Choose **Later** to postpone that version for 24 hours.
+
+### Your controls
+
+Manage **Install app updates automatically** in **Setup & data → App updates**. If you turned off automatic checks, that preference stays off. Windows may still ask for administrator approval.
+
+If an automatic installation fails, Companion avoids repeating the same installation in a loop. Open **App updates** to review the issue and retry manually.
+
+## Automatic collector repair
+
+If **Game compatibility** shows **0 of 4 collectors match** after an upgrade, Companion can update recognized older collectors in the connected Live 10703 folder. You do not need a separate repair download.
 
 Open your local library and make sure **Read automatically** is on in **Game connection**. Leave Companion running and close every Blade & Soul Live client. To turn this feature on or off, go to **Setup & data → Game compatibility → Update collectors automatically when Live is closed**. Manual reading leaves the collectors unchanged.
 
@@ -22,10 +38,10 @@ Drag an account in the left sidebar to the highlighted line. Hold over **Show mo
 
 Companion saves your order automatically and shows it on the **Accounts** page. The **Up** and **Down** buttons are still available. When a search or folder shows only some accounts, moving one leaves the hidden accounts in their existing positions.
 
-## Updating to 2.0.6
+## Updating to 2.0.7
 
-- **2.0.0 through 2.0.5** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
-- **1.2.0 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.6**. Close all Live clients first if you are on **1.5.17 or earlier**.
+- **2.0.0 through 2.0.6** — Open **Setup & data → App updates → Check for updates**, then choose **Update & restart**.
+- **1.2.0 through 1.5.20** — Choose **Check for updates** in the tray menu or **Setup & data**, then select **2.0.7**. Close all Live clients first if you are on **1.5.17 or earlier**.
 - **1.0.0 and 1.1 previews 12–15** — Exit Companion from the tray, close Live and run the installer linked above in the existing installation folder.
 
 If an older setup stopped, close the old installer and check for updates again. You can skip intermediate versions. If you saw **code 3** on exFAT, keep your installation and saved data in place. You can leave the drive format as it is.
@@ -50,7 +66,7 @@ Google Sheets syncing has been retired. Existing online documents are unchanged.
 
 ## First install
 
-1. Close Live and run **Ranking-Companion-Setup-2.0.6.exe**. Use **Game connection** to connect the Live folder containing your existing collectors. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
+1. Close Live and run **Ranking-Companion-Setup-2.0.7.exe**. Use **Game connection** to connect the Live folder containing your existing collectors. For a manual upgrade, first use **Exit companion** in the tray and keep your existing installation folder.
 2. Open Companion and enter the world on one character per account. Let the ranking scan finish. Larger rosters, server delays and area changes can extend a scan.
 3. Visit each character once to record normal inventory and gold. Automatic reading keeps the active character current. Inactive characters keep their last saved values.
 
@@ -68,7 +84,7 @@ Namdo Shrine, Hall of Trials and Substratum track Stage 5 and Stage 6 separately
 
 ## Updates and compatibility
 
-Companion 2.0.6 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Automatic repair waits for every Live client to close. It requires an existing, recognized collector installation and does not install a missing loader.
+Companion 2.0.7 supports both verified **NA/EU Live 5.49.10703.30** builds. NEO is unsupported. The four game components are unchanged from 1.5.20. A future game patch may require a new verified component bundle. Automatic repair waits for every Live client to close. It requires an existing, recognized collector installation and does not install a missing loader.
 
 The updater verifies the publisher signature on the listing, the installer size and its SHA-256 before starting setup. The installer itself is unsigned in Windows. Use the official release link above. Update checks do not upload your accounts, characters or rankings.
 
